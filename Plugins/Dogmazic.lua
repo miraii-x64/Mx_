@@ -155,5 +155,5 @@ return {
     Author = "Mx_",
     Category = "Music",
     Description = "Browser-based music controller powered by Dogmazic",
-    Load = MxWave.Load,
+    Load = Dogmazic.Load,
 }
