@@ -69,9 +69,9 @@ end
 
 function Dogmazic.Load(Mx)
     Mx:Command({
-        Name = "wave",
+        Name = "dogmazic",
         Usage = "search/open/radio/play/pause/skip/back",
-        Description = "Mx Wave music controller",
+        Description = "Dogmazic music controller",
 
         Callback = function(Args)
             local Action = Args[1] and Args[1]:lower()
@@ -83,7 +83,7 @@ function Dogmazic.Load(Mx)
                     Notify(
                         Mx,
                         "Warning",
-                        "Usage: wave search <query>"
+                        "Usage: dogmazic search <query>"
                     )
 						
                     return
@@ -142,7 +142,7 @@ function Dogmazic.Load(Mx)
                 Notify(
                     Mx,
                     "Warning",
-                    "Use: wave search/open/radio/play/pause/skip/back"
+                    "Use: dogmazic search/open/radio/play/pause/skip/back"
                 )
             end
         end,
