@@ -1,4 +1,4 @@
-local MxWave = {}
+local Dogmazic = {}
 
 local Actions = {
     play = {
@@ -52,7 +52,7 @@ local Open = function(URL)
     return false
 end
 
-local function MediaKey(Key)
+local MediaKey = function(Key)
     if (type(keypress) ~= "function"
         or type(keyrelease) ~= "function") then
         return false
@@ -67,7 +67,7 @@ local function MediaKey(Key)
     return Success
 end
 
-function MxWave.Load(Mx)
+function Dogmazic.Load(Mx)
     Mx:Command({
         Name = "wave",
         Usage = "search/open/radio/play/pause/skip/back",
