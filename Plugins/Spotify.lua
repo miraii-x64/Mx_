@@ -11,6 +11,7 @@ local Tap = function(Key)
 	if (type(keypress) ~= "function" or type(keyrelease) ~= "function") then
 		return false
 	end
+	
 	return (pcall(function()
 		keypress(Key)
 		task.wait(0.05)
@@ -23,6 +24,7 @@ local Load = function(Mx)
 		Name = "spotify",
 		Usage = "action",
 		Description = "play, pause, skip or back",
+			
 		Callback = function(Args)
 			local Action = #Args == 1 and Actions[Args[1]:lower()]
 				
